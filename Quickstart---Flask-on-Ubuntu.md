@@ -4,8 +4,8 @@
 1. [Basic files](#files)
 1. [Running Flask](#running-flask)
 
-# Project and virtual environment 
 <a name="venv"></a>
+# Project and virtual environment 
 
 1. Create the project folder and get into the directory:
    ```
@@ -89,8 +89,8 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    <p>Hello world!</p>
    ```
 
-# Running Flask
 <a name="running-flask"></a>
+# Running Flask
 
 1. Command:
    ```
