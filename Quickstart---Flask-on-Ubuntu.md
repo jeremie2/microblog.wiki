@@ -1,4 +1,4 @@
-# Quick start 
+# Project and virtual environment 
 
 1. Create the project folder and get into the directory:
    ```
