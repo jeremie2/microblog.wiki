@@ -84,8 +84,8 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
 # Running Flask
 
 1. Command:
-```
-flask run
-```
+   ```
+   flask run
+   ```
 
 2. Here we are: [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
