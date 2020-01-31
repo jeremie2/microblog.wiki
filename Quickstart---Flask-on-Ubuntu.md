@@ -1,11 +1,10 @@
 # Index
 
-1. [Project and virtual environment](#venv)
-1. [Basic files](#files)
-1. [Running Flask](#running-flask)
-1. [Stop Flask & virtual environment](#stop)
+1. [Project and virtual environment](#Project-and-virtual-environment)
+1. [Basic files](#Basic-files)
+1. [Running Flask](#Running-Flask)
+1. [Stop Flask & virtual environment](#Stop-Flask-&-virtual-environment)
 
-<a name="venv"></a>
 # Project and virtual environment 
 
 1. Create the project folder and get into the directory:
@@ -24,8 +23,6 @@
    ```
    pip install flask python-dotenv
    ```
-
-<a name="files"></a>
 # Basic files
 
 Structure of the project:
@@ -88,17 +85,14 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    <p>Hello world!</p>
    ```
 
-<a name="running-flask"></a>
 # Running Flask
 
 1. Command:
    ```
    flask run
    ```
-
 1. Here we are: [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
 
-[](#stop)
 # Stop Flask & virtual environment
 
 1. To stop the server press **[Ctrl+c]**
