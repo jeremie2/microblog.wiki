@@ -5,7 +5,7 @@
 mkdir microblog
 cd microblog
 ```
-2. Create the virtual environment and activate it:
+2. Creating virtual environment and activating it:
 ```
 python3 -m venv env
 source env/bin/activate
