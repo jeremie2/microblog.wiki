@@ -1,5 +1,7 @@
 # Project and virtual environment 
 
+[link](#running-flask)
+
 1. Create the project folder and get into the directory:
    ```
    mkdir microblog
@@ -82,6 +84,7 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    ```
 
 # Running Flask
+<a name="running-flask"></a>
 
 1. Command:
    ```
