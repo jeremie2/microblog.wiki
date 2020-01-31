@@ -13,9 +13,9 @@ The [Quickstart Flask on Ubuntu](Quickstart---Flask-on-Ubuntu) shows how to star
 
 As reported in many tutorials there are two ways to deliver a Flask project:
 * __module__: good for small projects (even a single file project)
-* __package__: good for bigger project so that you can manage into separated files and folders: routing, templates, database, users, etc...
+* __package__: good for bigger project so that you can separate routing, templates, database, users... into separated files and folders.
 
-The "package way" is the chosen one for microblog.
+The "package way" is the chosen one for this microblog project.
 
 ### Structure
 ```
