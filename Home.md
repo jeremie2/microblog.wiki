@@ -10,3 +10,22 @@ While studying a technology I like to document the topic I'm learning. This wiki
 The [Quickstart Flask on Ubuntu](Quickstart---Flask-on-Ubuntu) shows how to start with a basic but working project.<br>
 
 ### Module vs Package
+
+As reported in many tutorials there are two ways to deliver a Flask project:
+* __module__: good for small projects (even a single file project)
+* __package__: good for bigger project so that you can manage into separated files and folders: routing, templates, database, users, etc...
+
+The "package way" is the chosen one for microblog.
+
+### Structure
+```
+microblog/
+| venv/
+| templates/
+|   | home.html
+| app/
+|   | __init__.py
+|   | routes.py
+| microblog.py
+| .flaskenv
+```
