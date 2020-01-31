@@ -74,8 +74,6 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    from app import app
    from flask import render_template, url_for
 
-   app = Flask(__name__)
-
    @app.route('/')
    @app.route('/index')
    @app.route('/home')
