@@ -1,6 +1,11 @@
-# Project and virtual environment 
+# Index
 
-[link](#running-flask)
+1. [Project and virtual environment](#venv)
+1. [Basic files](#files)
+1. [Running Flask](#running-flask)
+
+# Project and virtual environment 
+<a name="venv"></a>
 
 1. Create the project folder and get into the directory:
    ```
@@ -20,6 +25,7 @@
    ```
 
 # Basic files
+<a name="files"></a>
 
 Structure of the project:
 ```
