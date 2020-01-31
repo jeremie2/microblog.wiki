@@ -85,7 +85,7 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
 
 * ~/microblog/app/routes.py
    ```
-   <h1>{{ url_for('index') }}
+   <h1>{{ url_for('index') }}</h1>
    <p>Hello world!</p>
    ```
 
