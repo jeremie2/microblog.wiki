@@ -21,7 +21,7 @@
 
 1. Install **Flask**:
    ```
-   pip install flask
+   pip install flask python-dotenv
    ```
 
 <a name="files"></a>
@@ -56,12 +56,12 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    ```
 
 * microblog/**microblog.py**
-   ```
+   ```python
    from app import app
    ```
 
 * microblog/app/**\_\_init\_\_.py**
-   ```
+   ```python
    from flask import Flask
 
    app = Flask(__name__)
@@ -70,7 +70,7 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    ```
 
 * microblog/app/**routes.py**
-   ```
+   ```python
    from app import app
    from flask import render_template, url_for
 
@@ -84,7 +84,7 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    ```
 
 * microblog/app/templates/**home.html**
-   ```
+   ```html
    <h1>{{ url_for('index') }}</h1>
    <p>Hello world!</p>
    ```
