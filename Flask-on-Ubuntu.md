@@ -52,5 +52,40 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    from app import app
    ```
 
+* ~/microblog/app/__init__.py
+   ```
+   from flask import Flask
 
+   app = Flask(__name__)
 
+   from app import routes
+   ```
+
+* ~/microblog/app/routes.py
+   ```
+   from app import app
+   from flask import render_template, url_for
+
+   app = Flask(__name__)
+
+   @app.route('/')
+   @app.route('/index')
+   @app.route('/home')
+   def index():
+      return render_template('home.html', title='Home')
+   ```
+
+* ~/microblog/app/routes.py
+   ```
+   <h1>{{ url_for('index') }}
+   <p>Hello world!</p>
+   ```
+
+# Running Flask
+
+1. Command:
+```
+flask run
+```
+
+2. Here we are: [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
