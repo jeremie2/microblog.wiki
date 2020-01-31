@@ -1,16 +1,56 @@
 # Quick start 
 
 1. Create the project folder and get into the directory:
+   ```
+   mkdir microblog
+   cd microblog
+   ```
+
+1. Creating virtual environment and activating it:
+   ```
+   python3 -m venv env
+   source env/bin/activate
+   ```
+
+1. Install **Flask**:
+   ```
+   pip install flask
+   ```
+
+# Basic files
+
+Structure of the project:
 ```
-mkdir microblog
-cd microblog
+microblog/
+| venv/
+| templates/
+|   | home.html
+| app/
+|   | __init__.py
+|   | routes.py
+| microblog.py
+| .flaskenv
+
 ```
-2. Creating virtual environment and activating it:
+
+Create files and directories:
 ```
-python3 -m venv env
-source env/bin/activate
+mkdir app ./app/templates
+touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/home.html
 ```
-3. Install **Flask**:
-```
-pip install flask
-```
+
+### File's content
+
+* ~/microblog/.flaskenv
+   ```
+   FLASK_APP=microblog.py
+   FLASK_ENV=development
+   ```
+
+* ~/microblog/.microblog.py
+   ```
+   from app import app
+   ```
+
+
+
