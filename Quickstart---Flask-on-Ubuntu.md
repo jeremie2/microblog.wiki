@@ -49,18 +49,18 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
 
 ### File's content
 
-* ~/microblog/.flaskenv
+* microblog/**.flaskenv**
    ```
    FLASK_APP=microblog.py
    FLASK_ENV=development
    ```
 
-* ~/microblog/.microblog.py
+* microblog/**microblog.py**
    ```
    from app import app
    ```
 
-* ~/microblog/app/__init__.py
+* microblog/app/**\_\_init\_\_.py**
    ```
    from flask import Flask
 
@@ -69,7 +69,7 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    from app import routes
    ```
 
-* ~/microblog/app/routes.py
+* microblog/app/**routes.py**
    ```
    from app import app
    from flask import render_template, url_for
@@ -83,7 +83,7 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
       return render_template('home.html', title='Home')
    ```
 
-* ~/microblog/app/routes.py
+* microblog/app/templates/**home.html**
    ```
    <h1>{{ url_for('index') }}</h1>
    <p>Hello world!</p>
