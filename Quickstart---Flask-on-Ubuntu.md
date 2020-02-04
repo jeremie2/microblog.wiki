@@ -3,7 +3,7 @@
 1. [Project and virtual environment](#Project-and-virtual-environment)
 1. [Basic files](#Basic-files)
 1. [Running Flask](#Running-Flask)
-1. [Stop Flask & virtual environment](#Stop-Flask-&-virtual-environment)
+1. [Stop Flask and virtual environment](#Stop-Flask-and-virtual-environment)
 
 # Project and virtual environment 
 
@@ -93,9 +93,9 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
    ```
 1. Here we are: [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
 
-# Stop Flask & virtual environment
+# Stop Flask and virtual environment
 
-1. To stop the server press **[Ctrl+c]**
+1. To stop the server press **[Ctrl + C]**
 1. To exit from virtual environment ran the command:
    ```
    deactivate
