@@ -5,6 +5,13 @@
 I'm using this repo just to learn [Flask](https://www.palletsprojects.com/p/flask/) web framework, building a blog step by step following **The Flask Mega-Tutorial** by *Miguel Grinberg*.<br>
 While studying a technology I like to document the topic I'm learning. This wiki will help me to fix the concepts :wink:  
 
+# Index
+
+1. [Quickstart Flask on Ubuntu](#Quickstart-Flask-on-Ubuntu)
+1. [.Running the server](#.Running-the-server)
+1. [.flaskenv](#.flaskenv)
+
+
 # Quickstart Flask on Ubuntu
 
 The [Quickstart Flask on Ubuntu](Quickstart---Flask-on-Ubuntu) shows how to start with a basic but working project.<br>
@@ -29,3 +36,42 @@ microblog/
 | microblog.py
 | .flaskenv
 ```
+# Running the server
+
+1. Run these commands into the shell:
+   ```
+   cd microblog
+   source env/bin/activate
+   flask run
+   ```
+1. Click on this link http://127.0.0.1:5000/
+
+### Sharing the connection
+
+It's possible that you would like to see how the website looks on smartphones. If you are using a **trusted local network** (remember this project is running in *development* which is **unsafe!!**), then the `--host` option can be add to the `flask run` command:
+```
+flask run --host=0.0.0.0
+```
+This makes the website on your computer visible in the local network.
+For instance, if your IP is `192.168.0.5`, the website will be reach inside the LAN at the address http://192.168.0.5:5000/
+
+# .flaskenv
+
+* Every time you start a session you should export the **FLASK_APP** variable, running `export FLASK_APP=microblog.py`.<br>
+* Every time you change a file you should stop and restart the server.
+
+Annoying? Yes!
+
+`Microblog/.flaskenv` file makes thing easier:
+1. Install **python-dotenv** package:
+   ```
+   pip install python-dotenv
+   ```
+1. Create the **Microblog/.flaskenv** file with the following strings inside:
+   ```
+   FLASK_APP=microblog.py
+   FLASK_ENV=development
+   ```
+   :bangbang: **the development option is not meant to be used in production.**
+
+Now start the server just typing `flask run` and after you have changed some files, just refresh the page to see the result!
