@@ -8,8 +8,8 @@ While studying a technology I like to document the topic I'm learning. This wiki
 # Index
 
 1. [Quickstart Flask on Ubuntu](#Quickstart-Flask-on-Ubuntu)
-1. [.Running the server](#.Running-the-server)
-1. [.flaskenv](#.flaskenv)
+1. [Run and stop Flask](#Run-and-stop-Flask)
+1. [flaskenv](#flaskenv)
 
 
 # Quickstart Flask on Ubuntu
@@ -36,7 +36,7 @@ microblog/
 | microblog.py
 | .flaskenv
 ```
-# Running the server
+# Run and stop Flask
 
 1. Run these commands into the shell:
    ```
@@ -55,7 +55,15 @@ flask run --host=0.0.0.0
 This makes the website on your computer visible in the local network.
 For instance, if your IP is `192.168.0.5`, the website will be reach inside the LAN at the address http://192.168.0.5:5000/
 
-# .flaskenv
+### Server stop and exit venv
+
+1. To stop the server press **[Ctrl + C]**
+1. To exit from virtual environment ran the command:
+   ```
+   deactivate
+   ```
+
+# flaskenv
 
 * Every time you start a session you should export the **FLASK_APP** variable, running `export FLASK_APP=microblog.py`.<br>
 * Every time you change a file you should stop and restart the server.
