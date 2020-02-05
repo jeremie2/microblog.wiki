@@ -90,7 +90,7 @@ Now start the server just typing `flask run` and after you have changed some fil
    ```
    flask db init
    ```
-* The following commands need to be run after changing `models.py`.
+* The following commands need to be run after changing **models.py**.
    ```
    flask db migrate -m "type a message"
    flask db upgrade
