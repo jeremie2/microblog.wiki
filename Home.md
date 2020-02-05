@@ -10,7 +10,7 @@ While studying a technology I like to document the topic I'm learning. This wiki
 1. [Quickstart Flask on Ubuntu](#Quickstart-Flask-on-Ubuntu)
 1. [Run and stop Flask](#Run-and-stop-Flask)
 1. [flaskenv](#flaskenv)
-
+1. [Database](#Database)
 
 # Quickstart Flask on Ubuntu
 
@@ -83,3 +83,24 @@ Annoying? Yes!
    :bangbang: **the development option is not meant to be used in production.**
 
 Now start the server just typing `flask run` and after you have changed some files, just refresh the page to see the result!
+
+# Database
+
+* Create database:
+   ```
+   flask db init
+   ```
+* The following commands need to be run after changing `models.py`.
+   ```
+   flask db migrate -m "type a message"
+   flask db upgrade
+   ```
+### Adding items via Flask shell
+
+* Initialize a user, set password, add to db:
+   ```
+   u = User(username='sara', email='sara@mail.com')
+   u.set_password('scuby')
+   db.session.add(u)
+   db.session.commit()
+   ```
