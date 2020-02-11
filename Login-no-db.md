@@ -1,4 +1,4 @@
-# Login form
+# Login form with no db
 
 **The following instruction are just useful to build a graphical login form, no database has been yet set up**.
 
@@ -57,11 +57,15 @@ class LoginForm(FlaskForm):
 We import the class **LoginForm**, we create an instance of it (**form = LoginForm()**) and passing into *render_template* **form=form** the *login.html* page will be able to build the login form.
 
 ```python
+from flask import render_template, url_for, redirect, flash
 from app.forms import LoginForm
 
-@app.route("/login")
+@app.route("/login", methods=['GET', 'POST'])
 def login():
     form = LoginForm()
+    if form.validate_on_submit():
+        flash(f"You are logged in as usere: { form.username.data }, remember me: {form.remember_me.data}")
+        return redirect(url_for('index'))
     return render_template('login.html', title="Sign In", form=form)
 ```
 
@@ -77,11 +81,17 @@ Thanks to flask-wtk package and the LoginForm class, we don't have to write almo
 {{ form.hidden_tag() }}
     <p>
         {{ form.username.label }}<br>
-        {{ form.username(size=32) }}
+        {{ form.username(size=32) }}<br>
+        {% for error in form.username.errors %}
+        <span style="color: red;">[{{ error }}]</span>
+        {% endfor %}
     </p>
     <p>
         {{ form.password.label }}<br>
-        {{ form.password(size=32) }}
+        {{ form.password(size=32) }}<br>
+        {% for error in form.password.errors %}
+        <span style="color: red;">[{{ error }}]</span>
+        {% endfor %}
     </p>
     <p>
         {{ form.remember_me() }}
