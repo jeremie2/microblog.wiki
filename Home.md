@@ -87,7 +87,7 @@ Now start the server just typing `flask run` and after you have changed some fil
 
 # Login form
 
-See the page [[Login form]].
+See the page [[Login no db]].
 
 # Database
 
