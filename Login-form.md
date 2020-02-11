@@ -67,7 +67,7 @@ def login():
 
 ## app/templates/routes.py
 
-Thanks to flask-wtk package and the LoginForm class, we don't have write almost any html string to build the form. We just use variables like *form.username* into Jinja templates.
+Thanks to flask-wtk package and the LoginForm class, we don't have to write almost any html string to build the form. We just use variables like *form.username* into Jinja templates.
 
 ```html
 {% extends "base.html" %}
