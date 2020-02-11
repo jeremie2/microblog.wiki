@@ -27,12 +27,19 @@ class Config(object):
 
 ## app/\_\_init\_\_.py
 
+In this case we load configuration "_from_object_". Remember that there are other ways to do that depending on the configuration system we use.
+
 ```python
 from config import Config 
 
 app.config.from_object(Config)
 ```
+
 ## app/forms.py
+
+This is the base for the *login.html* page.
+Setting *username*, *password*, etc.. we are going to tell to the template how the form will look and act.
+
 ```python
 from flask_wtf import FlaskForm
 from wtforms import StringField, PasswordField, BooleanField, SubmitField
@@ -46,16 +53,22 @@ class LoginForm(FlaskForm):
 ```
 
 ## app/routes.py
+
+We import the class **LoginForm**, we create an instance of it (**form = LoginForm()**) and passing into *render_template* **form=form** the *login.html* page will be able to build the login form.
+
 ```python
 from app.forms import LoginForm
 
 @app.route("/login")
 def login():
     form = LoginForm()
-    return render_template('login.html', title="Sign In",form=form)
+    return render_template('login.html', title="Sign In", form=form)
 ```
 
-## app/routes.py
+## app/templates/routes.py
+
+Thanks to flask-wtk package and the LoginForm class, we don't have write almost any html string to build the form. We just use variables like *form.username* into Jinja templates.
+
 ```html
 {% extends "base.html" %}
 {% block content %}
