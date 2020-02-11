@@ -15,7 +15,7 @@
 
 1. Creating virtual environment and activating it:
    ```
-   python3 -m venv env
+   python3 -m venv venv
    source env/bin/activate
    ```
 
