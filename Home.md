@@ -10,6 +10,7 @@ While studying a technology I like to document the topic I'm learning. This wiki
 1. [Quickstart Flask on Ubuntu](#Quickstart-Flask-on-Ubuntu)
 1. [Run and stop Flask](#Run-and-stop-Flask)
 1. [flaskenv](#flaskenv)
+1. [Login form](#Login-form)
 1. [Database](#Database)
 
 # Quickstart Flask on Ubuntu
@@ -62,6 +63,9 @@ For instance, if your IP is `192.168.0.5`, the website will be reach inside the 
    ```
    deactivate
    ```
+# Login form
+
+See the page [[Login form]].
 
 # flaskenv
 
