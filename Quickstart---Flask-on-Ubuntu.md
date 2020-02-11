@@ -30,7 +30,7 @@ Structure of the project:
 microblog/
 | venv/
 | templates/
-|   | home.html
+|   | index.html
 | app/
 |   | __init__.py
 |   | routes.py
