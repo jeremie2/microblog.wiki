@@ -42,7 +42,7 @@ microblog/
 Create files and directories:
 ```
 mkdir app ./app/templates
-touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/home.html
+touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/index.html
 ```
 
 ### File's content
@@ -74,12 +74,11 @@ touch .flaskenv microblog.py ./app/__init__.py ./app/routes.py ./app/templates/h
 
    @app.route('/')
    @app.route('/index')
-   @app.route('/home')
    def index():
-      return render_template('home.html', title='Home')
+      return render_template('index.html', title='Home')
    ```
 
-* microblog/app/templates/**home.html**
+* microblog/app/templates/**index.html**
    ```html
    <h1>{{ url_for('index') }}</h1>
    <p>Hello world!</p>
