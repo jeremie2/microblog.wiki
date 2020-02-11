@@ -10,7 +10,8 @@ While studying a technology I like to document the topic I'm learning. This wiki
 1. [Quickstart Flask on Ubuntu](#Quickstart-Flask-on-Ubuntu)
 1. [Run and stop Flask](#Run-and-stop-Flask)
 1. [flaskenv](#flaskenv)
-1. [Login form](#Login-form)
+1. [Shell context](#Shell-context)
+1. [Forms](#Forms)
 1. [Database](#Database)
 
 # Quickstart Flask on Ubuntu
@@ -85,7 +86,23 @@ Annoying? Yes!
 
 Now start the server just typing `flask run` and after you have changed some files, just refresh the page to see the result!
 
-# Login form
+# Shell context
+
+Sometimes it can be useful to run the Python shell in virtual environment... but it's quite annoying to load every times the same modules at the beginning of the session.
+
+The good thing is that it's possible to configure **microblog.py** so that you'll find modules ready to use. In this case the file has been configured to load useful stuff related to the database:
+```python
+from app import app, db
+from app.models import User, Post
+
+@app.shell_context_processor
+def make_shell_context():
+    return {'db': db, 'User': User, 'Post': Post}
+```
+
+# Forms
+
+### Login form
 
 See the pages:
 * [[Login no db]]:
@@ -93,6 +110,13 @@ See the pages:
    * flash welcome message at validation on index.html.
 
 # Database
+
+### Database files
+
+See the pages:
+* [[Database files]]:
+
+### Database commands
 
 * Create database:
    ```
