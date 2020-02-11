@@ -63,9 +63,6 @@ For instance, if your IP is `192.168.0.5`, the website will be reach inside the 
    ```
    deactivate
    ```
-# Login form
-
-See the page [[Login form]].
 
 # flaskenv
 
@@ -87,6 +84,10 @@ Annoying? Yes!
    :bangbang: **the development option is not meant to be used in production.**
 
 Now start the server just typing `flask run` and after you have changed some files, just refresh the page to see the result!
+
+# Login form
+
+See the page [[Login form]].
 
 # Database
 
