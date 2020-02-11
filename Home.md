@@ -87,7 +87,10 @@ Now start the server just typing `flask run` and after you have changed some fil
 
 # Login form
 
-See the page [[Login no db]].
+See the pages:
+* [[Login no db]]:
+   * flash message for no validation;
+   * flash welcome message at validation on index.html.
 
 # Database
 
