@@ -32,3 +32,24 @@ basedir = os.path.abspath(os.path.dirname(__file__))
 
 * **SQLALCHEMY_TRACK_MODIFICATIONS = False**<br>
    Set to **False** to avoid "annoying" messages.
+
+# app/\_\_init\_\_.py
+
+Add to `app/__init__.py` the following lines:
+```python
+#from flask import Flask
+#from config import Config
+from flask_sqlalchemy import SQLAlchemy
+from flask_migrate import Migrate
+
+#app = Flask(__name__)
+#app.config.from_object(Config)
+db = SQLAlchemy(app)
+migrate = Migrate(app, db)
+
+#from app import routes
+from app import models
+```
+As usual this file is used to create instances, in this of the database and the migration (which run modification to the database).<br>
+Also the module **models** have been imported. Inside it there will be the database structure and rules.
+
