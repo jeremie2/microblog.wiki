@@ -88,9 +88,13 @@ Now start the server just typing `flask run` and after you have changed some fil
 
 # Shell context
 
-Sometimes it can be useful to run the Python shell in virtual environment... but it's quite annoying to load every times the same modules at the beginning of the session.
+Sometimes it can be useful to run the Python shell in virtual environment typing:
+```
+flask shell
+```
+... but it can be annoying to load every time the same modules at the beginning of the session.
 
-The good thing is that it's possible to configure **microblog.py** so that you'll find modules ready to use. In this case the file has been configured to load useful stuff related to the database:
+Fortunately it's possible to configure **microblog.py** so that you'll find modules ready to use. In this case the file has been configured to load useful stuff related to the database:
 ```python
 from app import app, db
 from app.models import User, Post
