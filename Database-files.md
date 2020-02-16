@@ -29,3 +29,6 @@ basedir = os.path.abspath(os.path.dirname(__file__))
   * __os.path.join__ is going to join `basedir` and `'app.db'` separated by a slash **/**.<br>
   Being *basedir = /home/USER_NAME/microblog*, the result is `/home/USER_NAME/microblog/app.db`.<br>
    Finally the custom address will be: `sqlite:////home/USER_NAME/microblog/app.db`.
+
+* **SQLALCHEMY_TRACK_MODIFICATIONS = False**<br>
+   Set to **False** to avoid "annoying" messages.
