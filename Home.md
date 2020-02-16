@@ -111,6 +111,12 @@ See the pages:
 
 # Database
 
+### Pips
+
+```
+pip install flask-sqlalchemy flask-migrate
+```
+
 ### Database files
 
 See the pages:
