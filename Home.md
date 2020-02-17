@@ -124,7 +124,7 @@ pip install flask-sqlalchemy flask-migrate
 ### Database files
 
 See the pages:
-* [[1 Database files - Users]]
+* [[DB_files Users and Posts]]
 
 ### Database commands
 
