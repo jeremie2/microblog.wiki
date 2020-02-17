@@ -137,12 +137,23 @@ See the pages:
    flask db migrate -m "type a message"
    flask db upgrade
    ```
-### Adding items via Flask shell
+### Managing db elements via Flask shell
 
-* Initialize a user, set password, add to db:
+* Create user with username, email and set password:
    ```
-   u = User(username='sara', email='sara@mail.com')
-   u.set_password('scuby')
-   db.session.add(u)
-   db.session.commit()
+   u = User(username='sara', email='sara@mail.com')  # create user
+   u.set_password('scuby')   # ..set password
+   ```
+* Save (or not) data into db and delete it:
+   ```
+   db.session.add(u)        # add user 'u' to db (only for this session!)
+   db.session.rollback()    # cancel changes
+   db.session.commit()      # make changes permanent
+   db.session.delete(u)     # delete user 'u'
+
+   ```
+* Queries:
+   ```
+   User.query.all()         # Create list with all users
+   User.query.get(1)        # return user with ID = 1
    ```
