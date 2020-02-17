@@ -53,3 +53,19 @@ from app import models
 As usual this file is used to create instances, in this of the database and the migration (which run modification to the database).<br>
 Also the module **models** have been imported. Inside it there will be the database structure and rules.
 
+# app/models.py
+
+We use a classes to set database elements. This means no need to use classic SQL queries but attributes and methods instead.
+
+```python
+from app import db
+
+class User(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    username = db.Column(db.String(64), index=True, unique=True)
+    email = db.Column(db.String(120), index=True, unique=True)
+    password_hash = db.Column(db.String(128))
+
+    def __repr__(self):
+        return '<User {}>'.format(self.username)
+```
