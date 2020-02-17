@@ -137,6 +137,12 @@ See the pages:
    flask db migrate -m "type a message"
    flask db upgrade
    ```
+* In case of problems you can go back running:
+   ```
+   flask db downgrade
+   ```
+
+
 ### Managing db elements via Flask shell
 
 * Create user with username, email and set password:
