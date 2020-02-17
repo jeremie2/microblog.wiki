@@ -82,9 +82,17 @@ class Post(db.Model):
 ```
 
 Please note:
-* __posts__: this isn't a field, it's just use to mark the **relationship** between the two tables. It is very useful for example while entering a new post:
+* __posts__: this isn't a field, it's just use to mark the **relationship** between the two tables. It is very useful and versatile. For example while entering a new post:
    ```
+   ## u = variable set for one of the users
    p = Post(body='my first post!', author=u)
    ```
    going straight to the user without passing from user_id of the Post table.
+   Or in a loop:
+   ```
+   posts = Post.query.all()
+   for i in posts:
+      print(i.id, i.author.username, i.body)
+   ```
+   Look how it can be combined into the attribute **i.author.username**.
 * __user_id__: is marked as **db.ForeignKey('user.id')**, where **user.id** is a reference to the id of Users table.  
