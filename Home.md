@@ -145,10 +145,9 @@ See the pages:
 
 ### Managing db elements via Flask shell
 
-* Create user with username, email and set password:
+* Create user with username and email:
    ```
    u = User(username='sara', email='sara@mail.com')  # create user
-   u.set_password('scuby')   # ..set password
    ```
 * Save (or not) data into db and delete it:
    ```
