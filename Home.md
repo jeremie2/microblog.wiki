@@ -13,6 +13,7 @@ While studying a technology I like to document the topic I'm learning. This wiki
 1. [Shell context](#Shell-context)
 1. [Forms](#Forms)
 1. [Database](#Database)
+1. [Password](#Password)
 
 # Quickstart Flask on Ubuntu
 
@@ -162,3 +163,7 @@ See the pages:
    User.query.all()         # Create list with all users
    User.query.get(1)        # return user with ID = 1
    ```
+
+# Password
+
+See page: [Password](Password)
