@@ -1,3 +1,5 @@
+In this part we learn how to manage user's registration and session.
+
 ## pip
 
 ```
