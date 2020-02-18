@@ -113,6 +113,8 @@ See the pages:
 * [[Login no db]]:
    * flash message for no validation;
    * flash welcome message at validation on index.html.
+* [[Login with db]]:
+   * managing registration of users.
 
 # Database
 
