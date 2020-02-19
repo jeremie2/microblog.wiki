@@ -102,7 +102,9 @@ from app.models import User
 #         return redirect(url_for('index'))
 #     return render_template('login.html', title="Sign In", form=form)
 ```
-* With the UserMixin used into `models.py`, is now available the **is_authenticated** property. If *True*, then user is redirected to the index.
-* If user is logging in and `form.validate_on_submit()` return True:<br>
-   the given _username_ will be filtered and if it isn't stored into db or `user.check_password()` return False, then an error message will be displayed and user will be redirect again to login.
-* Please not that 
+
+With the UserMixin used into `models.py`, is now available the **is_authenticated** property. If *True*, then user is redirected to the index.
+
+If user is logging in and `form.validate_on_submit()` return True, the given __username__ will be filtered:
+* if it isn't stored into db or `user.check_password()` return False, then an error message will be displayed and user will be redirect again to login;
+* else `login_user()` registers the user as logged and set current_user = user. User will be redirect to index.
