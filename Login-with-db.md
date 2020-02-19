@@ -33,6 +33,7 @@ The UserMixin class provides useful properties as:
 * **is_active**
 * **is_anonymous**
 * **get_id()**
+
 which make easy to manage the sessions of the users. We'll see them in action into **app/routes.py**.
 
 ```python
