@@ -72,6 +72,8 @@ class User(UserMixin, db.Model):
 def load_user(id):
     return User.query.get(int(id))
 ```
+At the end of the file there's a *user loader* function which help flask to track the user.
+Every time the logged in user visits a page, flask_login will get the ID and load the user.
 
 ## app/routes.py
 
