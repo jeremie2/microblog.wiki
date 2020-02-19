@@ -97,14 +97,13 @@ from app.models import User
         if user is None or not user.check_password(form.password.data):
             flash('Invalid username or password')
             return redirect(url_for('login'))
-
-#         flash(f"You are logged in as usere: { form.username.data }, remember me: {form.remember_me.data}")
+        login_user(user, remember=form.remember_me.data)
 #         return redirect(url_for('index'))
 #     return render_template('login.html', title="Sign In", form=form)
 ```
 
-With the UserMixin used into `models.py`, is now available the **is_authenticated** property. If *True*, then user is redirected to the index.
+With the UserMixin used into `models.py`, is now available the **is_authenticated** property. If *True*, then user is redirected to the index other wise again to login (last line of the code).
 
 If user is logging in and `form.validate_on_submit()` return True, the given __username__ will be filtered:
 * if it isn't stored into db or `user.check_password()` return False, then an error message will be displayed and user will be redirect again to login;
-* else `login_user()` registers the user as logged and set current_user = user. User will be redirect to index.
+* else `login_user()` registers the user as logged and set *current_user* to user. User will be redirect to index.
