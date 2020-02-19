@@ -114,7 +114,9 @@ See the pages:
    * flash message for no validation;
    * flash welcome message at validation on index.html.
 * [[Login with db]]:
-   * managing registration of users.
+   * managing simple login (registration by flask shell).
+* [[Login and registration]]:
+   * Registration form integrated with db.
 
 # Database
 
