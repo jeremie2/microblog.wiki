@@ -113,7 +113,7 @@ In case of login errors red messages will be displayed.
 
 ## app/templates/base.html
 
-_base.html_ has been enriched with a "with block". If login works properly user will see the message built inside _routes.py_.
+_base.html_ has been enriched with a "with block". If login works properly user will see the message built inside _routes.py_ with the _flash_ function.
 
 ```html
 <!DOCTYPE html>
