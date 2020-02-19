@@ -69,7 +69,13 @@ def login():
     return render_template('login.html', title="Sign In", form=form)
 ```
 
-## app/templates/routes.py
+If **login works**:
+   1. _flash_ function generate a message for the user that will be displayed into the *index* page;
+   1. the user is redirect to _index_.
+
+If login **doesn't works**, user will still see _login_ page with highlighted errors.
+
+## app/templates/login.html
 
 Thanks to flask-wtk package and the LoginForm class, we don't have to write almost any html string to build the form. We just use variables like *form.username* into Jinja templates.
 
@@ -103,4 +109,42 @@ Thanks to flask-wtk package and the LoginForm class, we don't have to write almo
 </form>
 {% endblock %}
 ```
+In case of login errors red messages will be displayed.
 
+## app/templates/base.html
+
+_base.html_ has been enriched with a "with block". If login works properly user will see the message built inside _routes.py_.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    {% if title %}
+    <title>{{ title }} - Microblog</title>
+    {% else %}
+    <title>Welcome to Microblog</title>
+    {% endif %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+    <p>
+        Microblog:
+        <a href="{{ url_for('index') }}">Home</a>
+        <a href="{{ url_for('login') }}">Login</a>
+        <hr>
+    </p>
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    <ul>
+        {% for message in messages %}
+        <li>{{ message }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+</body>
+</html>
+```
