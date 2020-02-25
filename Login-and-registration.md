@@ -2,6 +2,8 @@ Finally a working login system with registration form connected to db.
 
 ## app/forms.py
 
+
+
 ```python
 from flask_wtf import FlaskForm
 from wtforms import StringField, PasswordField, BooleanField, SubmitField
