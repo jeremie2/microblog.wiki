@@ -117,7 +117,8 @@ See the pages:
    * managing simple login (registration by flask shell).
 * [[Login and registration]]:
    * Registration form integrated with db.
-* [[Login and registration extras]]:
+* [[Login required]]:
+   * Homepage visible only after login.
 
 # Database
 
