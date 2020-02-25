@@ -2,8 +2,6 @@ Finally a working login system with registration form connected to db.
 
 ## app/forms.py
 
-
-
 ```python
 from flask_wtf import FlaskForm
 from wtforms import StringField, PasswordField, BooleanField, SubmitField
@@ -32,7 +30,6 @@ class RegistrationForm(FlaskForm):
         user = User.query.filter_by(email=email.data).first()
         if user is not None:
             raise ValidationError('Please use a different email address.')
-
 ```
 
 ## app/templates/register.html
@@ -117,8 +114,6 @@ from app.models import User
 
 @app.route("/")
 @app.route("/index")
-## use it if you want the user to visit homepage only after login
-##@login_required
 def index():
     return render_template('index.html', title='Home')
 
