@@ -79,6 +79,10 @@ class Post(db.Model):
 
     def __repr__(self):
         return f'<Post {self.body}>'
+
+@login.user_loader
+def load_user(id):
+    return User.query.get(int(id))
 ```
 
 Please note:
@@ -96,3 +100,9 @@ Please note:
    ```
    Look how it can be combined into the attribute **i.author.username**.
 * __user_id__: is marked as **db.ForeignKey('user.id')**, where **user.id** is a reference to the id of Users table.  
+* __user loader__: the load_user(id) function is simply getting the user by querying the db. The decorator comes here to load the user in memory during his navigation.  
+   ```python
+   @login.user_loader
+   def load_user(id):
+       return User.query.get(int(id))
+   ```
