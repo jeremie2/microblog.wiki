@@ -84,6 +84,25 @@ class RegistrationForm(FlaskForm):
 ...
 <p>New User? <a href="{{ url_for('register') }}">Click to Register!</a></p>
 ```
+## app/templates/base.html
+
+An "if" block is here checking whether the user is logged in or not. Thanks to **Flask-Login** it's possible to check the **is_anonimous** condition.
+
+```html
+...
+<body>
+    <p>
+        Microblog:
+        <a href="{{ url_for('index') }}">Home</a>
+        {% if current_user.is_anonymous %}
+        <a href="{{ url_for('login') }}">Login</a>
+        {% else %}
+        <a href="{{ url_for('logout') }}">Logout</a>
+        {% endif %}
+        <hr>
+    </p>
+...
+```
 
 ## app/routes.py
 ```python
