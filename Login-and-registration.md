@@ -105,6 +105,9 @@ An "if" block is here checking whether the user is logged in or not. Thanks to *
 ```
 
 ## app/routes.py
+
+* __login_required__: loaded to use @login_required decorator. You can use it when you want users to visit a page only after the logged in.
+
 ```python
 from app import app, db
 from flask import render_template, url_for, flash, redirect, request
@@ -112,12 +115,12 @@ from app.forms import LoginForm, RegistrationForm
 from flask_login import current_user, login_user, logout_user, login_required
 from app.models import User
 
-
 @app.route("/")
 @app.route("/index")
+## use it if you want the user to visit homepage only after login
+##@login_required
 def index():
     return render_template('index.html', title='Home')
-
 
 @app.route('/login', methods=['GET', 'POST'])
 def login():
@@ -133,12 +136,10 @@ def login():
         return redirect(url_for('index'))
     return render_template('login.html', title="Sign In", form=form)
 
-
 @app.route('/logout')
 def logout():
     logout_user()
     return redirect(url_for('index'))
-
 
 @app.route('/register', methods=['GET', 'POST'])
 def register():
@@ -154,6 +155,15 @@ def register():
         return redirect(url_for('login'))
     return render_template('register.html', title='Register', form=form)
 ```
+__register()__: python looks here as a spoken language :wink:<br>
+If current user is authenticated he will redirected to the index. Obviously non need of registration.<br>
+If registration form validates on submit:
+* an instance of __User__ object will be created storing _username_ and _email_;
+* __password__ will be stored into db;
+* a congratulation **flash message** will be generated and will be displayed into `base.html` template;
+* finally user get redirected to login page, where after registration he can login for the first time.
+If registration form doesn't validate on submit, then user will be redirected to `register.html`.
+
 
 ## app/templates/register.html
 
