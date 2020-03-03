@@ -58,7 +58,7 @@ flask run --host=0.0.0.0
 This makes the website on your computer visible in the local network.
 For instance, if your IP is `192.168.0.5`, the website will be reach inside the LAN at the address http://192.168.0.5:5000/
 
-### Server stop and exit venv
+### Stop server and exit venv
 
 1. To stop the server press **[Ctrl + C]**
 1. To exit from virtual environment ran the command:
