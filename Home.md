@@ -73,7 +73,7 @@ For instance, if your IP is `192.168.0.5`, the website will be reach inside the 
 
 Annoying? Yes!
 
-`Microblog/.flaskenv` file makes thing easier:
+`Microblog/.flaskenv` file makes things easier:
 1. Install **python-dotenv** package:
    ```
    pip install python-dotenv
