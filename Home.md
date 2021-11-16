@@ -51,12 +51,12 @@ microblog/
 
 ### Sharing the connection
 
-It's possible that you would like to see how the website looks on smartphones. If you are using a **trusted local network** (remember this project is running in *development* which is **unsafe!!**), then the `--host` option can be add to the `flask run` command:
+It's possible that you would like to see how the website looks on smartphones. If you are using a **trusted local network** (remember this project is running in *development* mode which is **unsafe!!**), then the `--host` option can be add to the `flask run` command:
 ```
 flask run --host=0.0.0.0
 ```
 This makes the website on your computer visible in the local network.
-For instance, if your IP is `192.168.0.5`, the website will be reach inside the LAN at the address http://192.168.0.5:5000/
+For instance, if your IP is `192.168.0.5`, the website will be reached at this address: http://192.168.0.5:5000/
 
 ### Stop server and exit venv
 
